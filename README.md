@@ -28,12 +28,14 @@
 `TRHjr9TrMWtdQxrH72bCg5LJ2XQU9PkQEL`
 
 ### 💠 Litecoin (LTC)
-`ltc1qdapm3c45s6dngspmvh9wen52ymf7mt5hcyxkfm`
+`ltc1qdapm3c45s6dngspmvhwen52ymf7mt5hcyxkfm`
+
+> در پنل مدیریت وب‌اپ، حدود هر ۵ روز یک یادآوری دونیت نمایش داده می‌شود و از منوی کناری هم می‌توان «حمایت از پروژه» را باز کرد.
 
 ---
 
 
-# PopwerPs-Core
+# PowerPS-Core
 
 # ربات Power Proxy Seller
 
